@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" width="420" height="230">
+  <defs>
+    <linearGradient id="de-dz-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2B2B2B"/>
+      <stop offset="55%" stop-color="#333333"/>
+      <stop offset="100%" stop-color="#1E6B38"/>
+    </linearGradient>
+    <linearGradient id="de-dz-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DD0000"/>
+      <stop offset="50%" stop-color="#8B4513"/>
+      <stop offset="100%" stop-color="#006233"/>
+    </linearGradient>
+    <linearGradient id="de-dz-bot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFCE00"/>
+      <stop offset="55%" stop-color="#9E8B18"/>
+      <stop offset="100%" stop-color="#006233"/>
+    </linearGradient>
+  </defs>
+
+  <!-- German-Algerian waving ribbon -->
+  <g transform="translate(8, 6)">
+    <!-- White right half of Algerian flag -->
+    <path d="M 275,78 C 318,74 358,42 396,8 L 410,66 C 368,100 326,122 278,118 Z" fill="#FFFFFF" stroke="#444444" stroke-width="0.9"/>
+    <!-- Top stripe -->
+    <path d="M 10,8 C 70,-12 135,12 195,48 C 232,70 258,79 282,78 L 280,92 C 254,93 224,82 188,60 C 130,24 68,4 14,22 Z" fill="url(#de-dz-top)"/>
+    <!-- Middle stripe -->
+    <path d="M 14,22 C 68,4 130,24 188,60 C 224,82 254,93 280,92 L 279,106 C 250,107 218,95 182,73 C 126,38 66,18 18,36 Z" fill="url(#de-dz-mid)"/>
+    <!-- Bottom stripe -->
+    <path d="M 18,36 C 66,18 126,38 182,73 C 218,95 250,107 279,106 L 278,119 C 246,120 212,108 176,86 C 122,52 64,32 22,50 Z" fill="url(#de-dz-bot)"/>
+    <!-- Algerian Red Crescent & Star -->
+    <g transform="translate(278, 92) rotate(-14)">
+      <path d="M 6,-15 A 15,15 0 1,0 6,15 A 12,12 0 1,1 6,-15 Z" fill="#D21034"/>
+      <polygon points="8,-5 9.8,-1.2 14,-1.2 10.6,1.2 11.9,5.2 8,2.8 4.1,5.2 5.4,1.2 2,-1.2 6.2,-1.2" fill="#D21034"/>
+    </g>
+  </g>
+
+  <!-- Crisp Vector Typography -->
+  <text x="16" y="138" font-family="'Segoe UI', Arial, sans-serif" font-size="36" font-weight="600" fill="#4A4A4A">coopération</text>
+  <text x="16" y="178" font-family="'Segoe UI', Arial, sans-serif" font-size="36" font-weight="600" fill="#4A4A4A">allemande</text>
+  <text x="16" y="210" font-family="'Segoe UI', Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="0.6" fill="#C8102E">DEUTSCHE ZUSAMMENARBEIT</text>
+</svg>

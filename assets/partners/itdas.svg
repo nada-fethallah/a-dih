@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" fill="none">
+  <!-- Top Green Swoosh -->
+  <path d="M18 175 C32 72, 148 10, 278 46 C296 51, 298 72, 276 74 C248 76, 224 58, 178 52 C110 44, 52 94, 24 176 Z" fill="#22D415" />
+  <!-- Middle Orange Swoosh -->
+  <path d="M14 196 C44 106, 168 48, 286 86 C302 91, 304 112, 284 114 C256 116, 232 96, 184 92 C118 86, 56 130, 20 198 Z" fill="#F59316" />
+  <!-- Bottom Cyan-Blue Swoosh -->
+  <path d="M22 192 C28 242, 134 260, 256 226 C294 215, 306 186, 300 156 C292 184, 260 206, 206 218 C118 238, 42 224, 22 192 Z" fill="#00B8F5" />
+
+  <!-- Arabic Institutional Name -->
+  <text
+    x="160"
+    y="148"
+    text-anchor="middle"
+    font-family="'Cairo', 'Tahoma', 'Arial', sans-serif"
+    font-weight="700"
+    font-size="18.5"
+    fill="#111111"
+  >المعهد التقني لتنمية الزراعة الصحراوية</text>
+
+  <!-- ITDAS Bold Italic Serif Wordmark -->
+  <text
+    x="160"
+    y="188"
+    text-anchor="middle"
+    font-family="'Georgia', 'Times New Roman', serif"
+    font-weight="900"
+    font-style="italic"
+    font-size="42"
+    letter-spacing="4"
+    fill="#111111"
+  >ITDAS</text>
+</svg>

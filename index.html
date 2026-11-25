@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A-DIH Biskra — Hub d'Innovation Digitale en Agrobusiness</title>
+  <meta
+    name="description"
+    content="Digital Innovation Hub en Agrobusiness à Biskra (A-DIH) — Accompagnement à la transformation numérique des PME agricoles et agroalimentaires. Composante InnovAgro / GIZ."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Static Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="A-DIH Biskra">
+        <img src="assets/logo-adih-main.png" alt="Logo A-DIH Agro-Digital Innovation Hub" class="brand-logo" />
+      </a>
+
+      <!-- Menu permanent à 5 entrées (Accueil accessible via le logo) -->
+      <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
+        <a href="services.html" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="projets.html" class="nav-link" data-i18n="nav.projectsOnly">Projets</a>
+        <a href="partenaires.html" class="nav-link" data-i18n="nav.partnersOnly">Partenaires</a>
+        <a href="actualites.html" class="nav-link" data-i18n="nav.news">Actualités</a>
+        <a href="contact.html" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Sélecteur de langue">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="ar">AR</button>
+        </div>
+        <button
+          type="button"
+          class="btn btn-primary btn-sm header-cta-desktop"
+          data-open-modal="join"
+          data-i18n="cta.join"
+        >
+          Rejoindre le A-DIH
+        </button>
+        <button
+          type="button"
+          class="mobile-toggle"
+          id="mobileToggle"
+          aria-expanded="false"
+          aria-controls="mainNav"
+          aria-label="Menu"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section id="accueil" class="hero">
+      <!-- Full-Hero Background: Photorealistic Aerial View of Biskra (Oasis, Greenhouses, Pivots & Sand Dunes) -->
+      <div class="hero-backdrop-scene" aria-hidden="true">
+        <img src="assets/hero-biskra-aerial.jpg" alt="" class="hero-aerial-photo" />
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div id="particles-js" class="hero-particles" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span>🌿</span>
+            <span data-i18n="hero.pill">Hub d'Innovation Digitale en Agrobusiness • Biskra</span>
+          </div>
+          <h1 class="hero-title" data-i18n-html="hero.title">
+            Accélérons la <span class="highlight">transition digitale</span> de l'agriculture et de l'agroalimentaire à Biskra
+          </h1>
+          <p class="hero-desc" data-i18n="hero.desc">
+            L'A-DIH Biskra accompagne les exploitations agricoles, PME agroalimentaires et startups AgriTech pour tester les technologies (IoT, drones, IA), renforcer les compétences et conquérir de nouveaux marchés.
+          </p>
+          <div class="hero-ctas">
+            <a href="contact.html" class="btn btn-primary" data-i18n="cta.contact">
+              Contactez-nous
+            </a>
+            <button type="button" class="btn btn-outline-light" data-open-modal="join" data-i18n="cta.join">
+              Rejoindre le A-DIH
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PRÉSENTATION SYNTHÉTIQUE DU A-DIH (CDC & TdR) -->
+    <section id="apropos" class="section">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-split-text">
+            <span class="eyebrow" data-i18n="about.eyebrow">À propos</span>
+            <h2 class="section-title" data-i18n="about.title">
+              Présentation du A-DIH Biskra
+            </h2>
+            <p class="section-subtitle" data-i18n="about.desc">
+              Le Digital Innovation Hub en Agrobusiness à Biskra (A-DIH) est une structure qui accompagne les acteurs du secteur agricole et agroalimentaire à adopter les technologies numériques et l'innovation. Déployé dans le cadre de la composante InnovAgro du projet « Développement entrepreneuriat digital et vert » (DGA), il est cofinancé par le BMZ et l'Union européenne, porté par le MECSME et mis en œuvre par la GIZ.
+            </p>
+            <ul class="about-checklist">
+              <li>
+                <span class="check-dot">✓</span>
+                <span data-i18n="about.obj1">Accompagner la transformation digitale des exploitations et PME agricoles/agroalimentaires via des services concrets.</span>
+              </li>
+              <li>
+                <span class="check-dot">✓</span>
+                <span data-i18n="about.obj2">Renforcer l'écosystème de l'innovation dans le sud algérien en connectant entreprises, chercheurs et startups AgriTech.</span>
+              </li>
+              <li>
+                <span class="check-dot">✓</span>
+                <span data-i18n="about.obj3">Améliorer les rendements, réduire les coûts et faciliter l'accès aux marchés nationaux et à l'export.</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="about-feature-panel">
+            <div class="about-panel-badge">🌴 Pourquoi Biskra ?</div>
+            <h3 data-i18n="about.h1Title">Un terrain idéal d'expérimentation et d'innovation</h3>
+            <p data-i18n="about.h1Desc">
+              Leader en dattes Deglet Nour et maraîchage sous serre, Biskra concentre un secteur agroalimentaire actif avec de forts avantages à l'export.
+            </p>
+            <div class="about-panel-metrics">
+              <div>
+                <strong>40%</strong>
+                <span>des besoins nationaux couverts</span>
+              </div>
+              <div>
+                <strong>6</strong>
+                <span>membres fondateurs</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. NOS MISSIONS (LES 4 PILIERS DIH) -->
+    <section id="missions" class="section section-alt">
+      <div class="container">
+        <div class="section-header center">
+          <h2 class="section-title" data-i18n="pillars.title">Nos missions</h2>
+          <p class="section-subtitle" data-i18n="pillars.subtitle">
+            Une approche structurée et pragmatique pour accompagner chaque entreprise de l'idée jusqu'au déploiement.
+          </p>
+        </div>
+        <div class="pillars-grid pillars-grid-4">
+          <!-- 1. Tester avant d'investir (Agri-Drone + IoT scan waves on crop) -->
+          <article class="pillar-card">
+            <div class="pillar-visual">
+              <div class="pillar-visual-bg" aria-hidden="true"></div>
+              <svg class="pillar-pop-svg" viewBox="0 0 120 120" aria-hidden="true">
+                <defs>
+                  <linearGradient id="beam1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8DC13F" stop-opacity="0.65"/>
+                    <stop offset="100%" stop-color="#6ECAF3" stop-opacity="0.06"/>
+                  </linearGradient>
+                </defs>
+                <!-- Scan beam -->
+                <polygon points="60,44 26,108 94,108" fill="url(#beam1)"/>
+                <!-- Pulsing IoT Signal Rings -->
+                <path class="anim-pulse" d="M42,66 Q60,54 78,66" fill="none" stroke="#1C9E5E" stroke-width="2.5" stroke-linecap="round"/>
+                <path class="anim-pulse" d="M35,78 Q60,64 85,78" fill="none" stroke="#8DC13F" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Smart Leaf / Crop -->
+                <path d="M60,106 C60,91 74,82 84,82 C84,96 73,106 60,106 Z" fill="#8DC13F"/>
+                <path d="M60,106 C60,93 46,86 38,86 C38,98 48,106 60,106 Z" fill="#1C9E5E"/>
+                <line x1="60" y1="86" x2="60" y2="108" stroke="#144D29" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Agri-Drone -->
+                <ellipse cx="60" cy="34" rx="26" ry="8.5" fill="#6ECAF3"/>
+                <ellipse cx="60" cy="32" rx="22" ry="6.5" fill="#E6F6FD"/>
+                <path d="M44,29 C44,16 76,16 76,29 Z" fill="#144D29"/>
+                <ellipse cx="60" cy="38" rx="10" ry="3.2" fill="#8DC13F"/>
+                <rect x="20" y="23" width="18" height="3.2" rx="1.6" fill="#144D29"/>
+                <rect x="82" y="23" width="18" height="3.2" rx="1.6" fill="#144D29"/>
+                <circle cx="29" cy="28" r="2.5" fill="#1C9E5E"/>
+                <circle cx="91" cy="28" r="2.5" fill="#1C9E5E"/>
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title" data-i18n="pillars.p1Title">Tester avant d'investir</h3>
+              <p class="pillar-desc" data-i18n="pillars.p1Desc">
+                Expérimentez capteurs IoT, fermes pilotes et outils numériques sans risque avant d'engager vos investissements.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. Compétences & Formation (Training Board + Certificate + Cap) -->
+          <article class="pillar-card">
+            <div class="pillar-visual">
+              <div class="pillar-visual-bg" aria-hidden="true"></div>
+              <svg class="pillar-pop-svg" viewBox="0 0 120 120" aria-hidden="true">
+                <!-- Easel Legs -->
+                <line x1="42" y1="76" x2="32" y2="98" stroke="#144D29" stroke-width="4" stroke-linecap="round"/>
+                <line x1="78" y1="76" x2="88" y2="98" stroke="#144D29" stroke-width="4" stroke-linecap="round"/>
+                <line x1="60" y1="76" x2="60" y2="95" stroke="#1C9E5E" stroke-width="3.5" stroke-linecap="round"/>
+                <!-- Workshop Whiteboard -->
+                <rect x="20" y="28" width="80" height="50" rx="8" fill="#ffffff" stroke="#144D29" stroke-width="3"/>
+                <rect x="25" y="33" width="70" height="40" rx="4" fill="#E6F6FD"/>
+                <!-- Presentation Content (Steps & Progress) -->
+                <circle cx="40" cy="48" r="7" fill="#1C9E5E"/>
+                <path d="M36,48 L39,51 L45,45" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="54" y1="45" x2="86" y2="45" stroke="#144D29" stroke-width="3" stroke-linecap="round"/>
+                <line x1="54" y1="53" x2="78" y2="53" stroke="#6ECAF3" stroke-width="3" stroke-linecap="round"/>
+                <line x1="34" y1="64" x2="86" y2="64" stroke="#8DC13F" stroke-width="3" stroke-linecap="round"/>
+                <!-- Floating Graduation Cap on Top Corner -->
+                <g transform="translate(0, -4)">
+                  <polygon points="60,8 86,18 60,28 34,18" fill="#8DC13F" stroke="#144D29" stroke-width="2" stroke-linejoin="round"/>
+                  <path d="M45,23 L45,33 C45,37 75,37 75,33 L75,23 L60,28 Z" fill="#144D29"/>
+                  <line x1="82" y1="19" x2="82" y2="33" stroke="#6ECAF3" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle class="anim-pulse" cx="82" cy="34" r="3" fill="#6ECAF3"/>
+                </g>
+                <!-- Spark -->
+                <path class="anim-pulse" d="M22,14 L24,19 L29,21 L24,23 L22,28 L20,23 L15,21 L20,19 Z" fill="#8DC13F"/>
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title" data-i18n="pillars.p2Title">Compétences &amp; Formation</h3>
+              <p class="pillar-desc" data-i18n="pillars.p2Desc">
+                Renforcez les capacités de vos dirigeants et équipes via des ateliers pratiques et des formations ciblées.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Écosystème & Mise en réseau (Connected People & Globe Network) -->
+          <article class="pillar-card">
+            <div class="pillar-visual">
+              <div class="pillar-visual-bg" aria-hidden="true"></div>
+              <svg class="pillar-pop-svg" viewBox="0 0 120 120" aria-hidden="true">
+                <!-- Animated Network Orbit -->
+                <circle class="anim-dash" cx="60" cy="56" r="36" fill="none" stroke="#6ECAF3" stroke-width="2.5"/>
+                <!-- Central Globe -->
+                <circle cx="60" cy="56" r="22" fill="#1C9E5E" stroke="#144D29" stroke-width="2.5"/>
+                <ellipse cx="60" cy="56" rx="10" ry="22" fill="none" stroke="#E6F6FD" stroke-width="1.8"/>
+                <line x1="38" y1="56" x2="82" y2="56" stroke="#E6F6FD" stroke-width="1.8"/>
+                <path d="M42,45 Q60,50 78,45" fill="none" stroke="#E6F6FD" stroke-width="1.6"/>
+                <path d="M42,67 Q60,62 78,67" fill="none" stroke="#E6F6FD" stroke-width="1.6"/>
+                <!-- Top Partner Avatar -->
+                <g transform="translate(60, 18)">
+                  <circle cx="0" cy="0" r="11" fill="#8DC13F" stroke="#144D29" stroke-width="2.2"/>
+                  <circle cx="0" cy="-2.5" r="3.2" fill="#ffffff"/>
+                  <path d="M-5.5,5.5 C-5.5,2.2 5.5,2.2 5.5,5.5" fill="#ffffff"/>
+                </g>
+                <!-- Bottom-Left Partner Avatar -->
+                <g transform="translate(26, 78)">
+                  <circle cx="0" cy="0" r="11" fill="#6ECAF3" stroke="#144D29" stroke-width="2.2"/>
+                  <circle cx="0" cy="-2.5" r="3.2" fill="#144D29"/>
+                  <path d="M-5.5,5.5 C-5.5,2.2 5.5,2.2 5.5,5.5" fill="#144D29"/>
+                </g>
+                <!-- Bottom-Right Partner Avatar -->
+                <g transform="translate(94, 78)">
+                  <circle cx="0" cy="0" r="11" fill="#8DC13F" stroke="#144D29" stroke-width="2.2"/>
+                  <circle cx="0" cy="-2.5" r="3.2" fill="#ffffff"/>
+                  <path d="M-5.5,5.5 C-5.5,2.2 5.5,2.2 5.5,5.5" fill="#ffffff"/>
+                </g>
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title" data-i18n="pillars.p3Title">Écosystème &amp; Mise en réseau</h3>
+              <p class="pillar-desc" data-i18n="pillars.p3Desc">
+                Connectez votre entreprise aux chercheurs, startups AgriTech, fournisseurs tech et marchés nationaux ou export.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Accès au financement (Coins + Growth Chart + Upward Arrow) -->
+          <article class="pillar-card">
+            <div class="pillar-visual">
+              <div class="pillar-visual-bg" aria-hidden="true"></div>
+              <svg class="pillar-pop-svg" viewBox="0 0 120 120" aria-hidden="true">
+                <!-- Growth Bars -->
+                <rect x="24" y="66" width="14" height="24" rx="4" fill="#6ECAF3" stroke="#144D29" stroke-width="2"/>
+                <rect x="44" y="52" width="14" height="38" rx="4" fill="#1C9E5E" stroke="#144D29" stroke-width="2"/>
+                <rect x="64" y="38" width="14" height="52" rx="4" fill="#8DC13F" stroke="#144D29" stroke-width="2"/>
+                <!-- Upward Growth Arrow -->
+                <path class="anim-pulse" d="M22,52 L48,36 L64,42 L92,18" fill="none" stroke="#144D29" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <polygon class="anim-pulse" points="95,15 82,17 91,27" fill="#144D29"/>
+                <!-- Stacked Finance Coins -->
+                <g transform="translate(86, 68)">
+                  <ellipse cx="0" cy="18" rx="16" ry="6" fill="#144D29"/>
+                  <ellipse cx="0" cy="13" rx="16" ry="6" fill="#1C9E5E" stroke="#144D29" stroke-width="1.8"/>
+                  <ellipse cx="0" cy="7" rx="16" ry="6" fill="#8DC13F" stroke="#144D29" stroke-width="1.8"/>
+                  <ellipse cx="0" cy="1" rx="16" ry="6" fill="#E6F6FD" stroke="#144D29" stroke-width="1.8"/>
+                </g>
+                <!-- Floating Coin Badge -->
+                <circle cx="86" cy="54" r="12" fill="#8DC13F" stroke="#144D29" stroke-width="2.2"/>
+                <path d="M86,47 V61 M82.5,51 C82.5,49.5 84,48.5 86,48.5 C88,48.5 89.5,49.5 89.5,51 C89.5,52.5 88,53 86,53.8 C84,54.5 82.5,55 82.5,56.5 C82.5,58 84,59 86,59 C88,59 89.5,58 89.5,56.5" stroke="#144D29" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+            <div class="pillar-body">
+              <h3 class="pillar-title" data-i18n="pillars.p4Title">Accès au financement</h3>
+              <p class="pillar-desc" data-i18n="pillars.p4Desc">
+                Bénéficiez d'un appui neutre pour valider vos choix technologiques et mobiliser des financements adaptés.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. BANNIÈRE SERVICE DIAGNOSTIC -->
+    <section id="diagnostic-banner" class="section" style="padding-top:3rem; padding-bottom:3rem;">
+      <div class="container">
+        <div class="diag-banner">
+          <div>
+            <span class="eyebrow" style="background:rgba(255,255,255,0.16); border-color:rgba(159,209,77,0.45); color:#a7dc52;" data-i18n="diag.eyebrow">
+              Service Diagnostic
+            </span>
+            <h2 class="section-title" style="color:#ffffff;" data-i18n="diag.title">
+              Diagnostic de maturité digitale
+            </h2>
+            <p style="margin:0; color:rgba(255,255,255,0.88);" data-i18n="diag.desc">
+              Un diagnostic complet sur 6 dimensions (Stratégie, Infrastructure, Capital humain, Gestion, Opérations, Écosystème) pour obtenir votre score sur 100 et un plan d'action clair en 2 à 3 jours.
+            </p>
+            <div class="diag-banner-badges">
+              <span class="diag-badge" data-i18n="diag.b1">✓ 100% Gratuit</span>
+              <span class="diag-badge" data-i18n="diag.b2">🔒 Confidentialité totale</span>
+              <span class="diag-badge" data-i18n="diag.b3">⏱ Résultats en 2–3 jours</span>
+            </div>
+          </div>
+          <div class="diag-cta-box">
+            <div class="score-preview">0 → 100</div>
+            <p style="font-size:0.86rem; color:rgba(255,255,255,0.85); margin:0.5rem 0 1.15rem;" data-i18n="diag.levels">
+              Novice • Apprenti • Challenger • Champion Digital
+            </p>
+            <a href="services.html#diagnostic" class="btn btn-secondary" style="width:100%;" data-i18n="cta.diagnostic">
+              Demander un diagnostic
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NOS SERVICES (3 SERVICES PILOTES) -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header center">
+          <span class="eyebrow" data-i18n="services.eyebrow">3 services pilotes</span>
+          <h2 class="section-title" data-i18n="services.title">Nos services</h2>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Des parcours opérationnels conçus pour les PME agroalimentaires, exploitations agricoles et porteurs de projets.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M9 19v-6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2zm0 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m0 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2z" />
+                </svg>
+              </div>
+              <div class="service-tag" data-i18n="services.s1Tag">Service Pilote 01</div>
+              <h3 data-i18n="services.s1Title">Diagnostic de maturité digitale</h3>
+              <p data-i18n="services.s1Desc">
+                Audit structuré de vos processus, outils et compétences pour identifier vos leviers de rentabilité et priorités de digitalisation.
+              </p>
+            </div>
+            <a href="services.html#diagnostic" class="service-link">
+              <span data-i18n="services.s1Cta">Lancer mon diagnostic</span> →
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path d="M12 14l6.16-3.422a12.083 12.083 0 0 1 .665 6.479A11.952 11.952 0 0 0 12 20.055a11.952 11.952 0 0 0-6.824-2.998 12.078 12.078 0 0 1 .665-6.479L12 14z" />
+                </svg>
+              </div>
+              <div class="service-tag" data-i18n="services.s2Tag">Service Pilote 02</div>
+              <h3 data-i18n="services.s2Title">Formations &amp; développement des capacités</h3>
+              <p data-i18n="services.s2Desc">
+                Ateliers dirigeants, gestion par la donnée, outils collaboratifs, IoT agricole, cybersécurité et intégration de l'IA dans l'agrobusiness.
+              </p>
+            </div>
+            <a href="services.html#formations" class="service-link">
+              <span data-i18n="services.s2Cta">S'inscrire aux formations</span> →
+            </a>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <div class="service-icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <div class="service-tag" data-i18n="services.s3Tag">Service Pilote 03</div>
+              <h3 data-i18n="services.s3Title">Développement de présence en ligne</h3>
+              <p data-i18n="services.s3Desc">
+                Création et structuration de votre vitrine digitale, catalogue export, traçabilité QR et visibilité commerciale sur les marchés B2B/B2C.
+              </p>
+            </div>
+            <a href="services.html#presence" class="service-link">
+              <span data-i18n="services.s3Cta">Développer ma visibilité</span> →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NOS CHIFFRES CLÉS -->
+    <section id="chiffres" class="stats-band">
+      <div class="container">
+        <div class="section-header center" style="margin-bottom:2.25rem;">
+          <span class="eyebrow" style="background:rgba(255,255,255,0.12); border-color:rgba(159,209,77,0.4); color:#a7dc52;" data-i18n="stats.eyebrow">
+            Nos chiffres
+          </span>
+          <h2 class="section-title" style="color:#ffffff;" data-i18n="stats.title">Chiffres clés</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-value" data-count="45" data-suffix="+">45+</div>
+            <div class="stat-label" data-i18n="stats.k1">Entreprises accompagnées</div>
+            <div class="stat-note" data-i18n="stats.k1Note">PME agroalimentaires &amp; exploitations</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="30" data-suffix="+">30+</div>
+            <div class="stat-label" data-i18n="stats.k2">Diagnostics réalisés</div>
+            <div class="stat-note" data-i18n="stats.k2Note">Évaluation sur 6 dimensions clés</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="6" data-suffix="">6</div>
+            <div class="stat-label" data-i18n="stats.k3">Partenaires fondateurs</div>
+            <div class="stat-note" data-i18n="stats.k3Note">Consortium académique, R&amp;D &amp; tech</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" data-count="12" data-suffix="+">12+</div>
+            <div class="stat-label" data-i18n="stats.k4">Formations &amp; ateliers</div>
+            <div class="stat-note" data-i18n="stats.k4Note">Sensibilisation, IA, IoT &amp; présence web</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. NOS PARTENAIRES & BAILLEURS -->
+    <section id="partenaires" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="partners.eyebrow">Nos partenaires</span>
+          <h2 class="section-title" data-i18n="partners.title">Nos partenaires et bailleurs de fonds</h2>
+          <p class="section-subtitle" data-i18n="partners.subtitle">
+            Un consortium pluridisciplinaire unissant recherche scientifique, conseil stratégique et solutions technologiques au service de Biskra.
+          </p>
+        </div>
+
+        <h3 class="partners-group-title" data-i18n="partners.consortiumTitle">Membres fondateurs du Consortium A-DIH Biskra</h3>
+
+        <!-- Bandeau / Carrousel des Partenaires Fondateurs (logos seuls) -->
+        <div class="logo-marquee" aria-label="Bandeau des partenaires fondateurs">
+          <div class="logo-marquee-track">
+            <span class="marquee-item" title="Université Mohamed Khider de Biskra (UMKB)"><img src="assets/partners/umkb.svg" alt="UMKB Biskra" /></span>
+            <span class="marquee-item" title="CRSTRA — Régions Arides"><img src="assets/partners/crstra.png" alt="CRSTRA" /></span>
+            <span class="marquee-item" title="ITDAS — Agronomie Saharienne"><img src="assets/partners/itdas.svg" alt="ITDAS — Agronomie Saharienne" /></span>
+            <span class="marquee-item" title="CRAPC – PTAPC Biskra"><img src="assets/partners/crapc.png" alt="CRAPC PTAPC Biskra" /></span>
+            <span class="marquee-item" title="The Best Consulting"><span class="marquee-monogram">TBC</span></span>
+            <span class="marquee-item" title="Startup MARTECE"><img src="assets/partners/martece.svg" alt="Startup MARTECE" /></span>
+            <!-- Duplicate set for seamless loop -->
+            <span class="marquee-item" title="Université Mohamed Khider de Biskra (UMKB)"><img src="assets/partners/umkb.svg" alt="UMKB Biskra" /></span>
+            <span class="marquee-item" title="CRSTRA — Régions Arides"><img src="assets/partners/crstra.png" alt="CRSTRA" /></span>
+            <span class="marquee-item" title="ITDAS — Agronomie Saharienne"><img src="assets/partners/itdas.svg" alt="ITDAS — Agronomie Saharienne" /></span>
+            <span class="marquee-item" title="CRAPC – PTAPC Biskra"><img src="assets/partners/crapc.png" alt="CRAPC PTAPC Biskra" /></span>
+            <span class="marquee-item" title="The Best Consulting"><span class="marquee-monogram">TBC</span></span>
+            <span class="marquee-item" title="Startup MARTECE"><img src="assets/partners/martece.svg" alt="Startup MARTECE" /></span>
+          </div>
+        </div>
+
+        <h3 class="partners-group-title" data-i18n="partners.donorsTitle">Bailleurs de fonds &amp; Cadre institutionnel</h3>
+        <div class="logo-marquee" aria-label="Bandeau des bailleurs de fonds">
+          <div class="logo-marquee-track reverse">
+            <span class="marquee-item" title="InnovAgro (DGA)"><img src="assets/logo-innovagro.png" alt="Logo InnovAgro" /></span>
+            <span class="marquee-item" title="BMZ — Coopération allemande"><img src="assets/partners/bmz.svg" alt="Logo BMZ" /></span>
+            <span class="marquee-item" title="Union Européenne"><img src="assets/partners/eu.svg" alt="Drapeau Union Européenne" /></span>
+            <span class="marquee-item" title="MECSME"><img src="assets/partners/mecsme.png" alt="Logo MECSME" /></span>
+            <span class="marquee-item" title="GIZ — Projet InnovAgro"><img src="assets/partners/giz.svg" alt="Logo GIZ" /></span>
+            <!-- Duplicate set for seamless loop -->
+            <span class="marquee-item" title="InnovAgro (DGA)"><img src="assets/logo-innovagro.png" alt="Logo InnovAgro" /></span>
+            <span class="marquee-item" title="BMZ — Coopération allemande"><img src="assets/partners/bmz.svg" alt="Logo BMZ" /></span>
+            <span class="marquee-item" title="Union Européenne"><img src="assets/partners/eu.svg" alt="Drapeau Union Européenne" /></span>
+            <span class="marquee-item" title="MECSME"><img src="assets/partners/mecsme.png" alt="Logo MECSME" /></span>
+            <span class="marquee-item" title="GIZ — Projet InnovAgro"><img src="assets/partners/giz.svg" alt="Logo GIZ" /></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ACTUALITÉS (3 DERNIÈRES) -->
+    <section id="actualites" class="section section-alt">
+      <div class="container">
+        <div class="section-header" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:1rem; max-width:none;">
+          <div>
+            <span class="eyebrow" data-i18n="news.eyebrow">Actualités</span>
+            <h2 class="section-title" data-i18n="news.title">Dernières actualités</h2>
+          </div>
+          <a href="actualites.html" class="btn btn-secondary btn-sm" data-i18n="news.all">Voir toutes les actualités →</a>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="news-cover" style="background-image: url('assets/photos/crstra-adih-event.jpg');">
+              <span class="news-cat" data-i18n="news.c1">Événement</span>
+              <span class="news-date">07 Mai 2026</span>
+            </div>
+            <div class="news-body">
+              <h3 data-i18n="news.n1Title">Atelier Sidi Yahia : Test en direct du Diagnostic Digital</h3>
+              <p data-i18n="news.n1Desc">
+                Expérimentation des services pilotes du A-DIH Biskra (Diagnostic Digital &amp; Solutions Digitales Agro) avec les PME agroalimentaires locales.
+              </p>
+              <a href="actualites.html" class="service-link" data-i18n="news.readMore">Lire la suite →</a>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-cover" style="background-image: url('assets/photos/bootcamp-adih.png');">
+              <span class="news-cat" data-i18n="news.c2">Formation</span>
+              <span class="news-date">16–17 Nov. 2025</span>
+            </div>
+            <div class="news-body">
+              <h3 data-i18n="news.n2Title">Bootcamp A-DIH Biskra : structuration du Hub &amp; services pilotes</h3>
+              <p data-i18n="news.n2Desc">
+                Réunion du consortium fondateur (UMKB, CRSTRA, ITDAS, CRAPC, TBC, MARTECE) avec la GIZ, l'UE et le MECSME pour lancer l'offre de services.
+              </p>
+              <a href="actualites.html#calendrier" class="service-link" data-i18n="news.readMore">Lire la suite →</a>
+            </div>
+          </article>
+
+          <article class="news-card">
+            <div class="news-cover" style="background-image: url('assets/photos/ecotimes-adih.webp');">
+              <span class="news-cat" data-i18n="news.c3">Appel à projets</span>
+              <span class="news-date">InnovAgro • Zibans</span>
+            </div>
+            <div class="news-body">
+              <h3 data-i18n="news.n3Title">AgriTech &amp; PME des Zibans : rejoignez la cohorte pilote</h3>
+              <p data-i18n="news.n3Desc">
+                Exploitations agricoles, conditionneurs et startups AgriTech (IoT, drones, IA, gestion de l'eau) : demandez votre diagnostic digital gratuit.
+              </p>
+              <a href="actualites.html" class="service-link" data-i18n="news.readMore">Lire la suite →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CTA PRINCIPAL BAS DE PAGE : REJOINDRE LE A-DIH -->
+    <section id="rejoindre" class="section">
+      <div class="container">
+        <div class="join-banner">
+          <div>
+            <h2 class="section-title" style="color:#ffffff; margin-bottom:0.5rem;" data-i18n="join.title">Rejoindre le A-DIH</h2>
+            <p class="section-subtitle" style="color:rgba(255,255,255,0.85);" data-i18n="join.subtitle">
+              Choisissez votre parcours selon votre profil pour collaborer avec le Hub ou bénéficier de nos services pilotes.
+            </p>
+          </div>
+
+          <div class="join-banner-actions">
+            <button type="button" class="btn btn-secondary" data-open-modal="join" data-profile="fournisseur" data-i18n="join.supBtn">
+              Je suis fournisseur de services digital
+            </button>
+            <button type="button" class="btn btn-outline-light" data-open-modal="join" data-profile="beneficiaire" data-i18n="join.benBtn">
+              Je veux être bénéficiaire de vos services
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact-footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1rem; flex-wrap:wrap;">
+            <img src="assets/logo-adih-main.png" alt="Logo A-DIH Biskra" style="height:46px; background:#fff; padding:5px 10px; border-radius:10px;" />
+            <img src="assets/logo-innovagro.png" alt="Logo InnovAgro" style="height:46px; background:#fff; padding:5px 10px; border-radius:10px;" />
+          </div>
+          <p style="font-size:0.88rem; margin:0 0 1rem;" data-i18n="footer.desc">
+            Digital Innovation Hub en Agrobusiness à Biskra — Composante InnovAgro du projet DGA (G-011891-003), cofinancé par le BMZ et l'Union européenne, porté par le MECSME et mis en œuvre par la GIZ.
+          </p>
+          <div class="social-row" aria-label="Réseaux sociaux">
+            <a href="#contact-footer" class="social-pill" aria-label="Facebook" title="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H8v3h2.3v8h3.2z"/>
+              </svg>
+            </a>
+            <a href="#contact-footer" class="social-pill" aria-label="Instagram" title="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#contact-footer" class="social-pill" aria-label="TikTok" title="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.34 0 .66.06.96.16V9.03a6.33 6.33 0 0 0-.96-.08A6.34 6.34 0 0 0 3.15 15.3 6.34 6.34 0 0 0 9.49 21.64a6.34 6.34 0 0 0 6.33-6.34V8.73a8.2 8.2 0 0 0 4.77 1.52V6.8a4.85 4.85 0 0 1-1-.11z"/>
+              </svg>
+            </a>
+            <a href="#contact-footer" class="social-pill" aria-label="LinkedIn" title="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="#contact-footer" class="social-pill" aria-label="X" title="X">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.navTitle">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="services.html" data-i18n="nav.services">Services</a></li>
+            <li><a href="projets.html" data-i18n="nav.projectsOnly">Projets</a></li>
+            <li><a href="partenaires.html" data-i18n="nav.partnersOnly">Partenaires</a></li>
+            <li><a href="actualites.html" data-i18n="nav.news">Actualités</a></li>
+            <li><a href="contact.html" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.servicesTitle">Services Pilotes</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#diagnostic" data-i18n="services.s1Title">Diagnostic de maturité digitale</a></li>
+            <li><a href="services.html#formations" data-i18n="services.s2Title">Formations &amp; capacités</a></li>
+            <li><a href="services.html#presence" data-i18n="services.s3Title">Présence en ligne</a></li>
+            <li><a href="index.html#rejoindre" data-i18n="cta.join">Rejoindre le A-DIH</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title" data-i18n="footer.contactTitle">Contact &amp; Localisation</h4>
+          <ul class="footer-links">
+            <li>📍 Biskra, Algérie</li>
+            <li>✉️ contact@a-dih-biskra.dz</li>
+            <li>📞 +213 (0) 33 XX XX XX</li>
+            <li>
+              <button type="button" class="btn btn-primary btn-sm" style="margin-top:0.5rem;" data-open-modal="diagnostic" data-i18n="cta.diagnostic">
+                Demander un diagnostic
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">© 2026 A-DIH Biskra — Tous droits réservés.</span>
+        <span data-i18n="footer.law">Protection des données personnelles conforme à la Loi algérienne n° 18-07 du 10 juin 2018.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE MODAL: REJOINDRE / DIAGNOSTIC -->
+  <div class="modal-backdrop" id="actionModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <button type="button" class="modal-close" id="closeModal" aria-label="Fermer">✕</button>
+      <span class="eyebrow" id="modalEyebrow">A-DIH Biskra</span>
+      <h2 id="modalTitle" style="margin:0.25rem 0 0.5rem; font-size:1.4rem; color:var(--petrol-dark);">
+        Rejoindre le A-DIH
+      </h2>
+      <p id="modalDesc" style="margin:0; font-size:0.9rem; color:var(--text-muted);">
+        Remplissez ce formulaire pour initier votre accompagnement ou partenariat avec le Hub.
+      </p>
+
+      <form id="adihForm" class="form-grid">
+        <div class="form-group">
+          <label for="profileType" data-i18n="form.profile">Votre profil</label>
+          <select id="profileType" name="profileType" required>
+            <option value="beneficiaire" data-i18n="form.optBen">Bénéficiaire (PME agroalimentaire / Exploitation / Startup)</option>
+            <option value="fournisseur" data-i18n="form.optSup">Fournisseur de services digitaux / Expert / Tech</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="fullName" data-i18n="form.name">Nom complet</label>
+          <input id="fullName" name="fullName" type="text" required placeholder="Ex. Mohamed Benali" />
+        </div>
+        <div class="form-group">
+          <label for="orgName" data-i18n="form.org">Entreprise / Exploitation / Organisation</label>
+          <input id="orgName" name="orgName" type="text" required placeholder="Ex. Palmeraie Oasis Biskra" />
+        </div>
+        <div class="form-group">
+          <label for="email" data-i18n="form.email">E-mail</label>
+          <input id="email" name="email" type="email" required placeholder="nom@entreprise.dz" />
+        </div>
+        <div class="form-group">
+          <label for="phone" data-i18n="form.phone">Téléphone</label>
+          <input id="phone" name="phone" type="tel" required placeholder="+213 6XX XX XX XX" />
+        </div>
+        <div class="form-group">
+          <label for="message" data-i18n="form.message">Besoin principal</label>
+          <textarea id="message" name="message" rows="3" placeholder="Diagnostic digital, formation, présence en ligne..."></textarea>
+        </div>
+
+        <label class="consent-box">
+          <input type="checkbox" id="lawConsent" required style="margin-top:0.2rem;" />
+          <span data-i18n="form.consent">
+            J'accepte le traitement confidentiel de mes données conformément à la Loi algérienne n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques.
+          </span>
+        </label>
+
+        <button type="submit" class="btn btn-primary" data-i18n="form.submit">Envoyer ma demande</button>
+        <div id="formFeedback" class="form-feedback"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

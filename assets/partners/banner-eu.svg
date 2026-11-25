@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 315" width="360" height="315">
+  <g transform="translate(45, 10)">
+    <rect width="270" height="180" fill="#003399"/>
+    <g fill="#FFCC00" transform="translate(135, 90)">
+      <g id="eu-star">
+        <polygon points="0,-10 2.939,-4.045 9.511,-3.09 4.755,1.545 5.878,8.09 0,5 -5.878,8.09 -4.755,1.545 -9.511,-3.09 -2.939,-4.045"/>
+      </g>
+      <use href="#eu-star" transform="translate(0,-60)"/>
+      <use href="#eu-star" transform="translate(30,-51.96)"/>
+      <use href="#eu-star" transform="translate(51.96,-30)"/>
+      <use href="#eu-star" transform="translate(60,0)"/>
+      <use href="#eu-star" transform="translate(51.96,30)"/>
+      <use href="#eu-star" transform="translate(30,51.96)"/>
+      <use href="#eu-star" transform="translate(0,60)"/>
+      <use href="#eu-star" transform="translate(-30,51.96)"/>
+      <use href="#eu-star" transform="translate(-51.96,30)"/>
+      <use href="#eu-star" transform="translate(-60,0)"/>
+      <use href="#eu-star" transform="translate(-51.96,-30)"/>
+      <use href="#eu-star" transform="translate(-30,-51.96)"/>
+    </g>
+  </g>
+  <text x="180" y="238" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#003399">Cofinancé par</text>
+  <text x="180" y="280" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="30" font-weight="700" fill="#003399">l’Union européenne</text>
+</svg>

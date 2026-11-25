@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 270" fill="none">
+  <!-- Background Grey Diamond Frame -->
+  <polygon points="110,54 208,152 110,250 12,152" fill="none" stroke="#D3D5D7" stroke-width="14"/>
+  <!-- Top Red Arch -->
+  <path d="M36 74 A74 74 0 0 1 184 74 L154 74 A44 44 0 0 0 66 74 Z" fill="#C4161C"/>
+  <!-- White Arch Rays -->
+  <g stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round">
+    <line x1="48" y1="68" x2="62" y2="68"/>
+    <line x1="56" y1="45" x2="69" y2="52"/>
+    <line x1="78" y1="24" x2="86" y2="36"/>
+    <line x1="110" y1="14" x2="110" y2="29"/>
+    <line x1="142" y1="24" x2="134" y2="36"/>
+    <line x1="164" y1="45" x2="151" y2="52"/>
+    <line x1="172" y1="68" x2="158" y2="68"/>
+  </g>
+  <!-- Gold Mosaic Blocks (Left & Bottom) -->
+  <g fill="#C6B24E">
+    <rect x="34" y="86" width="34" height="34"/>
+    <rect x="34" y="124" width="34" height="34"/>
+    <rect x="34" y="162" width="34" height="34"/>
+    <rect x="34" y="200" width="34" height="34"/>
+    <rect x="74" y="200" width="34" height="34"/>
+    <rect x="114" y="200" width="34" height="34"/>
+    <rect x="154" y="200" width="34" height="34"/>
+  </g>
+  <!-- Dark Green UB Geometric Monogram -->
+  <g fill="#0A5C2E">
+    <!-- U -->
+    <rect x="74" y="86" width="34" height="34"/>
+    <rect x="74" y="124" width="34" height="34"/>
+    <path d="M74 162 H108 V196 H90 C78 196 74 188 74 176 Z"/>
+    <rect x="122" y="86" width="16" height="34"/>
+    <rect x="122" y="124" width="16" height="34"/>
+    <path d="M122 162 H138 V178 C138 190 128 196 112 196 H108 V162 Z"/>
+    <!-- B -->
+    <path d="M154 86 H188 V116 C174 116 164 106 164 96 H154 Z"/>
+    <path d="M154 124 H182 C192 124 196 134 196 146 C196 158 188 158 182 158 H154 Z"/>
+    <path d="M154 162 H182 C192 162 196 172 196 184 C196 196 184 196 172 196 H154 Z"/>
+  </g>
+</svg>
