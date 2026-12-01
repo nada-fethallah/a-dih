@@ -175,29 +175,46 @@ const translations = {
     "prj.p4": "Accès au financement.",
     "prj.galEyebrow": "Galerie & Terrain",
     "prj.galTitle": "Ateliers, visites terrain & démonstrations",
-    "prj.g1Tag": "Atelier Sidi Yahia",
+    "prj.g1Tag": "Atelier Sidi Yahia • Mai 2026",
     "prj.g1Title": "Test du Diagnostic Digital",
-    "prj.g1Desc": "Session d'expérimentation du questionnaire de maturité digitale auprès des dirigeants de PME agroalimentaires de Biskra.",
-    "prj.g2Tag": "Visite Terrain",
+    "prj.g1Desc": "Session d'expérimentation en direct du questionnaire de maturité digitale auprès des dirigeants de PME agroalimentaires de Biskra.",
+    "prj.g2Tag": "Visites Terrain Biskra • En cours",
     "prj.g2Title": "Serres & Palmeraies Pilotes",
-    "prj.g2Desc": "Évaluation des besoins en capteurs IoT et gestion de l'irrigation dans les exploitations maraîchères et phœnicicoles.",
-    "prj.g3Tag": "Sensibilisation",
+    "prj.g2Desc": "Immersion et qualification des besoins en capteurs IoT et gestion de l'irrigation dans les exploitations maraîchères et phœnicicoles.",
+    "prj.g3Tag": "Bootcamp Consortium • Nov. 2025",
     "prj.g3Title": "Transition Digitale & IA",
-    "prj.g3Desc": "Ateliers pratiques sur l'automatisation administrative, la cybersécurité et le développement de la présence en ligne.",
+    "prj.g3Desc": "Structuration du Hub, lancement des 3 services pilotes et ateliers pratiques sur l'automatisation, la cybersécurité et la présence en ligne.",
+    "prj.g4Tag": "Bootcamp A-DIH • Biskra",
+    "prj.g4Title": "Réunion du Consortium Fondateur",
+    "prj.g4Desc": "Alignement des 6 partenaires fondateurs avec la GIZ, l'UE et le MECSME pour déployer l'offre de services AgriTech.",
+    "prj.g5Tag": "Rencontre R&D • CRSTRA",
+    "prj.g5Title": "Synergie Recherche & Entreprises",
+    "prj.g5Desc": "Échanges entre chercheurs, experts numériques et producteurs des Zibans autour des innovations agricoles durables.",
+    "prj.g6Tag": "Écosystème • InnovAgro",
+    "prj.g6Title": "Mobilisation des Acteurs Locaux",
+    "prj.g6Desc": "Présentation de la feuille de route du A-DIH Biskra aux PME, startups AgriTech et institutions d'appui de la wilaya.",
     "prj.ctxEyebrow": "Contexte du projet & Bailleurs",
-    "prj.ctxTitle": "Composante InnovAgro — Projet DGA (G-011891-003)",
-    "prj.ctxSub": "Déployé dans le cadre de la composante InnovAgro du projet « Développement entrepreneuriat digital et vert » (DGA, 01.02.2024 – 31.01.2028), le A-DIH Biskra est cofinancé par le BMZ et l'Union européenne, porté par le MECSME et mis en œuvre par la GIZ.",
+    "prj.ctxTitle": "Impulser l'innovation digitale et verte dans l'agrobusiness",
+    "prj.ctxSub": "Initié au sein du programme « Développement entrepreneuriat digital et vert » (composante InnovAgro, 2024–2028), le A-DIH Biskra soutient la modernisation des exploitations, PME agroalimentaires et startups AgriTech du sud algérien, grâce au cofinancement du BMZ et de l'Union européenne, sous l'égide du MECSME et la mise en œuvre de la GIZ.",
+    "prj.k1Label": "Période de mise en œuvre",
+    "prj.k1Val": "01.02.2024 – 31.01.2028",
+    "prj.k2Label": "Territoire pilote",
+    "prj.k2Val": "Wilaya de Biskra & Sud algérien",
+    "prj.k3Label": "Filières prioritaires",
+    "prj.k3Val": "Dattes, maraîchage sous serre & export",
+    "prj.k4Label": "Bénéficiaires",
+    "prj.k4Val": "PME agroalimentaires, exploitations & startups",
     "prj.testEyebrow": "Témoignages",
     "prj.testTitle": "Retours d'entreprises accompagnées",
     "prj.testSub": "Découvrez comment les acteurs agricoles et agroalimentaires des Zibans accélèrent leur transformation numérique grâce au A-DIH Biskra.",
     "prj.t1Quote": "« Le diagnostic de maturité digitale nous a permis d'identifier nos priorités sur la traçabilité des lots et de structurer notre présence en ligne vers les marchés export. »",
-    "prj.t1Name": "Palmeraie Zibans Export",
+    "prj.t1Name": "Gérant — Palmeraie Zibans Export",
     "prj.t1Sector": "Filière Dattes & Conditionnement — Tolga, Biskra",
     "prj.t2Quote": "« Grâce à l'approche Test Before Invest, nous avons pu évaluer les capteurs d'irrigation et de climat sous serre avant d'engager nos investissements. »",
-    "prj.t2Name": "Exploitation Maraîchère El-Ghrous",
+    "prj.t2Name": "Exploitant — Serres El-Ghrous",
     "prj.t2Sector": "Filière Maraîchage sous serre — Biskra",
     "prj.t3Quote": "« Les ateliers pratiques du Hub et la mise en réseau avec les chercheurs et partenaires du consortium ont accéléré le déploiement de notre solution AgriTech sur le terrain. »",
-    "prj.t3Name": "Oasis SmartSense",
+    "prj.t3Name": "Fondateur — Oasis SmartSense",
     "prj.t3Sector": "Startup AgriTech & IoT — Pôle d'Innovation Biskra",
     "prt.site": "Site officiel →",
     "prt.more": "En savoir plus →",
@@ -420,29 +437,46 @@ const translations = {
     "prj.p4": "Access to finance.",
     "prj.galEyebrow": "Gallery & Fieldwork",
     "prj.galTitle": "Workshops, Field Visits & Demonstrations",
-    "prj.g1Tag": "Sidi Yahia Workshop",
+    "prj.g1Tag": "Sidi Yahia Workshop • May 2026",
     "prj.g1Title": "Digital Diagnostic Live Test",
     "prj.g1Desc": "Live testing session of the digital maturity questionnaire with Biskra agrifood SME managers.",
-    "prj.g2Tag": "Field Visit",
+    "prj.g2Tag": "Biskra Field Visits • Ongoing",
     "prj.g2Title": "Pilot Greenhouses & Palm Groves",
-    "prj.g2Desc": "Assessment of IoT sensor needs and irrigation management across vegetable greenhouses and date farms.",
-    "prj.g3Tag": "Awareness",
+    "prj.g2Desc": "Field assessment of IoT sensor needs and irrigation management across vegetable greenhouses and date farms.",
+    "prj.g3Tag": "Consortium Bootcamp • Nov. 2025",
     "prj.g3Title": "Digital Transition & AI",
-    "prj.g3Desc": "Practical workshops on administrative automation, cybersecurity, and online presence development.",
+    "prj.g3Desc": "Hub structuring, launch of the 3 pilot services, and hands-on workshops on automation, cybersecurity, and online presence.",
+    "prj.g4Tag": "A-DIH Bootcamp • Biskra",
+    "prj.g4Title": "Founding Consortium Meeting",
+    "prj.g4Desc": "Alignment of the 6 founding partners with GIZ, EU, and MECSME to roll out the AgriTech service portfolio.",
+    "prj.g5Tag": "R&D Meetup • CRSTRA",
+    "prj.g5Title": "Research & Business Synergy",
+    "prj.g5Desc": "Exchanges between researchers, digital experts, and Zibans producers on sustainable agricultural innovation.",
+    "prj.g6Tag": "Ecosystem • InnovAgro",
+    "prj.g6Title": "Local Stakeholder Engagement",
+    "prj.g6Desc": "Presentation of the A-DIH Biskra roadmap to local SMEs, AgriTech startups, and support institutions.",
     "prj.ctxEyebrow": "Project Context & Donors",
-    "prj.ctxTitle": "InnovAgro Component — DGA Project (G-011891-003)",
-    "prj.ctxSub": "Deployed under the InnovAgro component of the 'Digital and Green Entrepreneurship Development' (DGA, 01.02.2024 – 31.01.2028) project, A-DIH Biskra is co-funded by BMZ and the European Union, led by MECSME, and implemented by GIZ.",
+    "prj.ctxTitle": "Driving Digital and Green Innovation in Agribusiness",
+    "prj.ctxSub": "Initiated under the 'Digital and Green Entrepreneurship Development' program (InnovAgro component, 2024–2028), A-DIH Biskra supports the modernization of farms, agrifood SMEs, and AgriTech startups in southern Algeria, co-funded by BMZ and the European Union, led by MECSME, and implemented by GIZ.",
+    "prj.k1Label": "Implementation Period",
+    "prj.k1Val": "01.02.2024 – 31.01.2028",
+    "prj.k2Label": "Pilot Territory",
+    "prj.k2Val": "Biskra Wilaya & Southern Algeria",
+    "prj.k3Label": "Priority Value Chains",
+    "prj.k3Val": "Dates, greenhouse farming & export",
+    "prj.k4Label": "Beneficiaries",
+    "prj.k4Val": "Agrifood SMEs, farms & startups",
     "prj.testEyebrow": "Testimonials",
     "prj.testTitle": "Feedback from Supported Businesses",
     "prj.testSub": "Discover how agricultural and agrifood actors in the Zibans region accelerate their digital transformation with A-DIH Biskra.",
     "prj.t1Quote": "“The digital maturity assessment helped us prioritize batch traceability and structure our online presence for export markets.”",
-    "prj.t1Name": "Palmeraie Zibans Export",
+    "prj.t1Name": "Managing Director — Palmeraie Zibans Export",
     "prj.t1Sector": "Dates & Packaging Sector — Tolga, Biskra",
     "prj.t2Quote": "“Thanks to the Test Before Invest approach, we evaluated greenhouse irrigation and climate sensors before committing capital.”",
-    "prj.t2Name": "El-Ghrous Greenhouse Farm",
+    "prj.t2Name": "Farm Operator — El-Ghrous Greenhouses",
     "prj.t2Sector": "Greenhouse Vegetable Farming — Biskra",
     "prj.t3Quote": "“The Hub's hands-on workshops and networking with researchers and consortium partners accelerated field deployment of our AgriTech solution.”",
-    "prj.t3Name": "Oasis SmartSense",
+    "prj.t3Name": "Founder — Oasis SmartSense",
     "prj.t3Sector": "AgriTech & IoT Startup — Biskra Innovation Hub",
     "prt.site": "Official website →",
     "prt.more": "Learn more →",
@@ -665,29 +699,46 @@ const translations = {
     "prj.p4": "الوصول إلى التمويل.",
     "prj.galEyebrow": "المعرض والميدان",
     "prj.galTitle": "الورشات، الزيارات الميدانية والعروض التطبيقية",
-    "prj.g1Tag": "ورشة سيدي يحيى",
+    "prj.g1Tag": "ورشة سيدي يحيى • ماي 2026",
     "prj.g1Title": "اختبار التشخيص الرقمي",
-    "prj.g1Desc": "جلسة تجريب ميداني لاستبيان النضج الرقمي مع مسيري المؤسسات الغذائية ببسكرة.",
-    "prj.g2Tag": "زيارة ميدانية",
+    "prj.g1Desc": "جلسة تجريب ميداني مباشرة لاستبيان النضج الرقمي مع مسيري المؤسسات الغذائية ببسكرة.",
+    "prj.g2Tag": "زيارات ميدانية بسكرة • جارية",
     "prj.g2Title": "البيوت البلاستيكية وواحات النخيل",
-    "prj.g2Desc": "تقييم احتياجات مستشعرات إنترنت الأشياء وتسيير السقي في المستثمرات الفلاحية.",
-    "prj.g3Tag": "التحسيس",
+    "prj.g2Desc": "معاينة وتحديد احتياجات مستشعرات إنترنت الأشياء وتسيير السقي في المستثمرات الفلاحية.",
+    "prj.g3Tag": "مخيم التحالف • نوفمبر 2025",
     "prj.g3Title": "التحول الرقمي والذكاء الاصطناعي",
-    "prj.g3Desc": "ورشات عملية حول الأتمتة الإدارية، الأمن السيبراني وتطوير الحضور الرقمي.",
+    "prj.g3Desc": "هيكلة القطب وإطلاق الخدمات التجريبية الثلاث وورشات عملية حول الأتمتة والأمن السيبراني والحضور الرقمي.",
+    "prj.g4Tag": "مخيم A-DIH • بسكرة",
+    "prj.g4Title": "اجتماع التحالف المؤسس",
+    "prj.g4Desc": "تنسيق الشركاء الستة المؤسسين مع GIZ والاتحاد الأوروبي وMECSME لإطلاق باقة الخدمات الفلاحية الرقمية.",
+    "prj.g5Tag": "لقاء البحث والتطوير • CRSTRA",
+    "prj.g5Title": "التكامل بين البحث والمؤسسات",
+    "prj.g5Desc": "تبادل الخبرات بين الباحثين والخبراء الرقميين ومنتجي الزيبان حول الابتكارات الفلاحية المستدامة.",
+    "prj.g6Tag": "المنظومة • InnovAgro",
+    "prj.g6Title": "تعبئة الفاعلين المحليين",
+    "prj.g6Desc": "عرض خارطة طريق قطب A-DIH بسكرة أمام المؤسسات الصغيرة والمتوسطة والشركات الناشئة وهيئات الدعم بالولاية.",
     "prj.ctxEyebrow": "سياق المشروع والجهات المانحة",
-    "prj.ctxTitle": "مكوّن InnovAgro — مشروع DGA (G-011891-003)",
-    "prj.ctxSub": "يندرج قطب A-DIH بسكرة ضمن مكوّن InnovAgro لمشروع «تطوير المقاولاتية الرقمية والخضراء» (DGA، 01.02.2024 – 31.01.2028)، بتمويل مشترك من BMZ والاتحاد الأوروبي، وإشراف وزارة اقتصاد المعرفة MECSME، وتنفيذ GIZ.",
+    "prj.ctxTitle": "دفع الابتكار الرقمي والأخضر في الأعمال الفلاحية",
+    "prj.ctxSub": "أُطلق قطب A-DIH بسكرة ضمن برنامج «تطوير المقاولاتية الرقمية والخضراء» (مكوّن InnovAgro، 2024–2028)، ويدعم عصرنة المستثمرات الفلاحية والمؤسسات الغذائية والشركات الناشئة في الجنوب الجزائري، بتمويل مشترك من BMZ والاتحاد الأوروبي، وإشراف MECSME، وتنفيذ GIZ.",
+    "prj.k1Label": "فترة التنفيذ",
+    "prj.k1Val": "01.02.2024 – 31.01.2028",
+    "prj.k2Label": "النطاق الجغرافي",
+    "prj.k2Val": "ولاية بسكرة والجنوب الجزائري",
+    "prj.k3Label": "الشعب ذات الأولوية",
+    "prj.k3Val": "التمور، الزراعات المحمية والتصدير",
+    "prj.k4Label": "المستفيدون",
+    "prj.k4Val": "المؤسسات الغذائية، المستثمرات والشركات الناشئة",
     "prj.testEyebrow": "شهادات",
     "prj.testTitle": "آراء المؤسسات المرافقة",
     "prj.testSub": "اكتشف كيف تسرّع المؤسسات الفلاحية والغذائية في منطقة الزيبان تحولها الرقمي بفضل قطب A-DIH بسكرة.",
     "prj.t1Quote": "«مكننا تشخيص النضج الرقمي من تحديد أولوياتنا في تتبع المنتجات وهيكلة حضورنا الرقمي نحو أسواق التصدير.»",
-    "prj.t1Name": "مؤسسة نخيل الزيبان للتصدير",
+    "prj.t1Name": "المسير — مؤسسة نخيل الزيبان للتصدير",
     "prj.t1Sector": "شعبة التمور والتعليب — طولقة، بسكرة",
     "prj.t2Quote": "«بفضل مقاربة الاختبار قبل الاستثمار، تمكنا من تقييم مستشعرات السقي والمناخ داخل البيوت البلاستيكية قبل الالتزام بالاستثمار.»",
-    "prj.t2Name": "مستثمرة الغروس للزراعات المحمية",
+    "prj.t2Name": "مستثمر فلاحي — بيوت الغروس المحمية",
     "prj.t2Sector": "شعبة الزراعات المحمية — بسكرة",
     "prj.t3Quote": "«ساهمت الورشات التطبيقية للقطب والتشبيك مع الباحثين وشركاء التحالف في تسريع نشر حلولنا الزراعية الذكية في الميدان.»",
-    "prj.t3Name": "واحة سمارت سنس",
+    "prj.t3Name": "المؤسس — واحة سمارت سنس",
     "prj.t3Sector": "مؤسسة ناشئة في التكنولوجيا الفلاحية — بسكرة",
     "prt.site": "الموقع الرسمي ←",
     "prt.more": "اقرأ المزيد ←",
@@ -982,4 +1033,139 @@ if (contactPageForm && contactPageFeedback) {
   } else {
     counters.forEach(animateCounter);
   }
+})();
+
+// Continuous Auto-Scroll & Mouse-Wheel Marquee Carousels (Galerie & Témoignages)
+(function initMarqueeCarousels() {
+  const setupCarousel = (viewportId, trackId, speed) => {
+    const track = document.getElementById(trackId);
+    const viewport = document.getElementById(viewportId);
+    if (!track || !viewport) return;
+
+    const originals = Array.from(track.children);
+    if (!originals.length) return;
+
+    // Ensure enough clones for a seamless infinite loop across wide screens
+    const repeatCount = originals.length < 4 ? 3 : 1;
+    for (let r = 0; r < repeatCount; r++) {
+      originals.forEach((card) => {
+        const clone = card.cloneNode(true);
+        clone.setAttribute("aria-hidden", "true");
+        track.appendChild(clone);
+      });
+    }
+
+    viewport.style.direction = "ltr";
+    Array.from(track.children).forEach((card) => {
+      card.style.direction = document.documentElement.dir || "ltr";
+    });
+
+    let paused = false;
+    let wheelTimeout = null;
+    const loopSpan = () => track.scrollWidth / (repeatCount + 1);
+
+    const wrapLoop = () => {
+      const span = loopSpan();
+      if (span <= 0) return;
+      if (viewport.scrollLeft >= span) {
+        viewport.scrollLeft -= span;
+      } else if (viewport.scrollLeft <= 0) {
+        viewport.scrollLeft += span;
+      }
+    };
+
+    const step = () => {
+      if (!paused) {
+        viewport.scrollLeft += speed;
+        wrapLoop();
+      }
+      requestAnimationFrame(step);
+    };
+
+    viewport.addEventListener(
+      "wheel",
+      (e) => {
+        const delta = Math.abs(e.deltaY) >= Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
+        if (delta !== 0) {
+          e.preventDefault();
+          paused = true;
+          viewport.scrollLeft += delta;
+          wrapLoop();
+          clearTimeout(wheelTimeout);
+          wheelTimeout = setTimeout(() => {
+            if (!viewport.matches(":hover")) paused = false;
+          }, 900);
+        }
+      },
+      { passive: false }
+    );
+
+    let isDown = false;
+    let startX = 0;
+    let startScroll = 0;
+    viewport.addEventListener("mousedown", (e) => {
+      isDown = true;
+      paused = true;
+      startX = e.pageX;
+      startScroll = viewport.scrollLeft;
+    });
+    window.addEventListener("mouseup", () => {
+      if (!isDown) return;
+      isDown = false;
+      if (!viewport.matches(":hover")) paused = false;
+    });
+    viewport.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      viewport.scrollLeft = startScroll - (e.pageX - startX);
+      wrapLoop();
+    });
+
+    viewport.addEventListener("mouseenter", () => { paused = true; });
+    viewport.addEventListener("mouseleave", () => { if (!isDown) paused = false; });
+
+    const dirObserver = new MutationObserver(() => {
+      const dir = document.documentElement.dir || "ltr";
+      Array.from(track.children).forEach((card) => {
+        card.style.direction = dir;
+      });
+    });
+    dirObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["dir"] });
+
+    requestAnimationFrame(step);
+  };
+
+  setupCarousel("galleryCarousel", "galleryTrack", 0.65);
+  setupCarousel("testimonialsCarousel", "testimonialsTrack", 0.55);
+})();
+
+// Scroll-Reveal Entrance Animation on Home Page Cards & Panels
+(function initScrollReveal() {
+  const targets = document.querySelectorAll(
+    ".about-split, .pillar-card, .service-card, .news-card, .stat-card, .diag-banner, .cta-band"
+  );
+  if (!targets.length) return;
+
+  if (
+    window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+    !("IntersectionObserver" in window)
+  ) {
+    return;
+  }
+
+  targets.forEach((el) => el.classList.add("reveal-item"));
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+
+  targets.forEach((el) => observer.observe(el));
 })();
